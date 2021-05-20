@@ -48,3 +48,10 @@ The launcher does not always close properly; the window will close but it will k
 You can not currently manually log-in. Clicking the log-in button causes the launcher to crash. To make use of this launcher you need to already be logged in either by:
 1. linking your frontier account with your steam account (so log-in is automatic); or
 2. logging in using dotnet (and then uninstalling dotnet and installing this... but, you know, if you've already got dotnet working ¯\\_(ツ)_/¯)
+
+## Error during application startup
+If you receive the following error:
+
+![image](https://user-images.githubusercontent.com/8346438/118902306-bdf2d200-b958-11eb-80b3-138f19c1fe67.png)
+
+Then you are running an older version wine-mono. You need to run version 6.1.1 or later.
