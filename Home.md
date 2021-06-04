@@ -20,7 +20,7 @@ You can install a later version of wine-mono either:
 1. [with protontricks](#with-protontricks); or
 2. [manually](#manually)
 
-But you must first download the msi. At the time of writing, this is version 6.2 and can be downloaded [here](https://github.com/madewokherd/wine-mono/releases/download/wine-mono-6.2.0/wine-mono-6.2.0-x86.msi).
+But you must first download the msi. At the time of writing, this is version 6.2.0 and can be downloaded [here](https://github.com/madewokherd/wine-mono/releases/download/wine-mono-6.2.0/wine-mono-6.2.0-x86.msi).
 
 Note that if you were previously using dotnet, you should start with a clean prefix (by deleting or moving the existing one).
 
