@@ -27,7 +27,7 @@ Note that if you were previously using dotnet, you should start with a clean pre
 ## with protontricks
 There's four steps:
 1. click 'Play' and let the game launch and fail;
-2. `protontricks -c 'wine64 uninstaller' 359320`
+2. `protontricks -c 'wine64 uninstaller' 359320 # change 359320 for different App IDs`
 3. Uninstall any existing version of 'Wine Mono Runtime' (by selecting it and clicking 'Remove')
 4. Click 'Install...' and select wine-mono-6.2.0-x86.msi
 
