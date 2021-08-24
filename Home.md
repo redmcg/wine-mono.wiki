@@ -1,5 +1,5 @@
 # Default wine-mono runs the Elite Dangerous Launcher
-The default version of wine-mono in Proton version 6.3-6 (wine-mono version 6.3.0) will run the Elite Dangerous Launcher.
+The default version of wine-mono in Proton version 6.3-6 (wine-mono version 6.3.0) will run the Elite Dangerous Launcher. No manual steps of modification is required.
 
 This rest of this Wiki is here for legacy purposes only.
 
