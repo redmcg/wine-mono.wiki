@@ -1,5 +1,11 @@
-# Default wine-mono
-The default version of wine-mono in Proton version 6.3-1 (wine-mono version 6.1.1) will run the Elite Dangerous Launcher; however, you will need to create the 'evidencehere' directory manually. The following command (using protontricks) should work for most set-ups:
+# Default wine-mono runs the Elite Dangerous Launcher
+The default version of wine-mono in Proton version 6.3-6 (wine-mono version 6.3.0) will run the Elite Dangerous Launcher.
+
+This rest of this Wiki is here for legacy purposes only.
+
+## Legacy Instructions
+
+Older versions of wine-mono required you to create the 'evidencehere' directory manually. The following command (using protontricks) would work for most set-ups:
 
 `protontricks -c 'mkdir ../../compatdata/359320/pfx/drive_c/users/steamuser/Local\ Settings/Application\ Data/Elite\ Dangerous\ Launcher_evidencehere' 359320`
 
