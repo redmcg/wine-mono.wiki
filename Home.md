@@ -3,6 +3,8 @@ The default version of wine-mono in Proton version 6.3-6 (wine-mono version 6.3.
 
 This rest of this Wiki is here for legacy purposes only.
 
+If you're new to Linux, the steps provided [here](https://www.addictivetips.com/ubuntu-linux-tips/elite-dangerous-linux/amp) (for installing Steam and Elite Dangerous) may prove useful. 
+
 ## Legacy Instructions
 
 Older versions of wine-mono required you to create the 'evidencehere' directory manually. The following command (using protontricks) would work for most set-ups:
