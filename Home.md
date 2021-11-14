@@ -48,7 +48,7 @@ There's two steps:
 ## Launcher Closing
 The launcher does not always close properly; the window will close but it will keep running in the background. You need to press 'Close' in Steam to force it to close.
 
-This has been fixed in wine-mono versions 6.4.0 and above (currently available in Proton Experimental and Proton 6.3.8+).
+This has been fixed in wine-mono versions 6.4.0 and above (currently available in Proton Experimental and Proton 6.3-8 or higher).
 
 ## Error during application startup
 If you receive the following error:
