@@ -49,7 +49,9 @@ Your prompt should now indicate it is a steam runtime command line by being pref
 1. Command line: `wine msiexec /i _<path_to_msi>_/wine-mono-9.2.0-x86.msi`; or
 2. GUI: `wine uninstaller`
 
-From the GUI you can click `Install` and select the MSI file. Note that you will need to close and re-open the GUI to confirm installation of the correct version. Even if installing with `msiexec`, it is still worth double checking the old version was uninstalled correctly.
+From the GUI you can click `Install` and select the MSI file. Note that you will need to close and re-open the GUI to confirm installation of the correct version. Even if installing with `msiexec`, it is still worth running `wine uninstaller` to double check the old version was uninstalled correctly.
+
+Note that Steam will not recognise the game as being closed until you also close the steam runtime command line.
 
 # Known Issues
 ## Launcher Closing
