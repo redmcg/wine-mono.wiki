@@ -40,9 +40,16 @@ There's four steps:
 4. Click 'Install...' and select wine-mono-6.4.0-x86.msi
 
 ## manually
-There's two steps:
-1. Set your wine prefix (example: `export WINEPREFIX=_<path_to_steam>_/steamapps/compatdata/359320/pfx`); and
-2. Run msiexec (example: `_<path_to_steam>_/steamapps/common/Proton\ 5.13/dist/bin/wine64 msiexec /i _<path_to_msi>_/wine-mono-6.4.0-x86.msi`
+The easiest way to get a bash prompt with the correct environment for your game is to:
+1. Set the launch options for your game to be `STEAM_COMPAT_LAUNCHER_SERVICE=proton %command%`;
+2. Run the game; and then
+3. Run (from the command line) `_<path_to_steam>_/steamapps/common/SteamLinuxRuntime_sniper/pressure-vessel/bin/steam-runtime-launch-client --bus-name=com.steampowered.App359320 -- bash` # change 359320 for different App IDs
+
+Your prompt should now indicate it is a steam runtime command line by being prefixed with something like `(steamrt sniper 0.20240618.92328)`. From here you can install wine-mono either by:
+1. Command line: `wine msiexec /i _<path_to_msi>_/wine-mono-9.2.0-x86.msi`; or
+2. GUI: `wine uninstaller`
+
+From the GUI you can click `Install` and select the MSI file. Note that you will need to close and re-open the GUI to confirm installation of the correct version. Even if installing with `msiexec`, it is still worth double checking the old version was uninstalled correctly.
 
 # Known Issues
 ## Launcher Closing
