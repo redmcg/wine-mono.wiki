@@ -28,7 +28,7 @@ You can install a later version of wine-mono either:
 1. [with protontricks](#with-protontricks); or
 2. [manually](#manually)
 
-But you must first download the msi. At the time of writing, the latest version is 6.4.0 and can be downloaded [here](https://github.com/madewokherd/wine-mono/releases/download/wine-mono-6.4.0/wine-mono-6.4.0-x86.msi).
+But you must first download the msi. At the time of writing, the latest version is 9.2.0 and can be downloaded [here](https://github.com/madewokherd/wine-mono/releases/download/wine-mono-9.2.0/wine-mono-9.2.0-x86.msi) .
 
 Note that if you were previously using dotnet, you should start with a clean prefix (by deleting or moving the existing one).
 
@@ -37,7 +37,7 @@ There's four steps:
 1. click 'Play' and let the game launch and fail;
 2. `protontricks -c 'wine64 uninstaller' 359320 # change 359320 for different App IDs`
 3. Uninstall any existing version of 'Wine Mono Runtime' (by selecting it and clicking 'Remove')
-4. Click 'Install...' and select wine-mono-6.4.0-x86.msi
+4. Click 'Install...' and select wine-mono-9.2.0-x86.msi
 
 ## manually
 The easiest way to get a bash prompt with the correct environment for your game is to:
